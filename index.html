@@ -3,183 +3,90 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9dfc9">
-  <meta name="description" content="Friendsland — Minecraft-проект. Открой дневник сервера.">
-  <title>Friendsland — скетчбук проекта</title>
+  <meta name="theme-color" content="#e9e1d1">
+  <meta name="description" content="Friendsland — небольшой Minecraft-проект, созданный игроками.">
+  <title>Friendsland — Minecraft project</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <div class="desk">
-    <div class="desk-note note-left">не забудь исследовать мир!</div>
-    <div class="desk-note note-right">Friendsland<br>field notes ✳</div>
-
     <header class="topbar">
-      <a class="brand" href="#" data-page="home" aria-label="Friendsland — обложка">
-        <span class="brand-icon">F<span>✳</span></span>
-        <span>Friendsland</span>
+      <a class="brand" href="#home" data-page="home">
+        <img src="assets/friendsland-emblem.jpg" alt="Рукописная эмблема Friendsland" class="brand-emblem">
+        <span class="brand-word">Friendsland</span>
       </a>
-      <span class="topbar-caption">личный дневник игрового мира</span>
-      <span class="topbar-edition">VOL. 01 · 2026</span>
+      <nav class="top-nav" aria-label="Разделы сайта">
+        <button data-page="home" class="top-nav-link is-active">Главная</button>
+        <button data-page="spawn" class="top-nav-link">Спавн</button>
+        <button data-page="rules" class="top-nav-link">Правила</button>
+        <button data-page="modpack" class="top-nav-link">Сборка</button>
+        <button data-page="news" class="top-nav-link">Новости</button>
+      </nav>
+      <span class="top-note">полевой дневник проекта <span>✎</span></span>
     </header>
 
-    <main class="book-shell" aria-label="Интерактивный скетчбук Friendsland">
-      <div class="book">
-        <div class="book-shadow"></div>
-        <aside class="left-page">
-          <div class="page-topline"><span>FRIENDSLAND</span><span>FIELD NOTES</span></div>
-          <div class="left-content">
-            <p class="hand-label">содержание тетради</p>
-            <h2>Наш<br>мир<span class="red-dot">.</span></h2>
-            <p class="left-intro">Записи о приключениях, местах и правилах нашего Minecraft-сервера.</p>
-            <div class="index-list">
-              <button class="index-link active" data-page="home"><span>01</span> Обложка <i>↗</i></button>
-              <button class="index-link" data-page="spawn"><span>02</span> Спавн <i>↗</i></button>
-              <button class="index-link" data-page="rules"><span>03</span> Правила <i>↗</i></button>
-              <button class="index-link" data-page="modpack"><span>04</span> Сборка <i>↗</i></button>
-              <button class="index-link" data-page="news"><span>05</span> Новости <i>↗</i></button>
+    <main class="site-main">
+      <div class="intro-line"><span class="handwritten">MINECRAFT PROJECT</span><span class="line"></span><span class="volume">VOL. 01 / FRIENDSLAND</span></div>
+      <div class="book-wrap">
+        <div class="book" id="book">
+          <aside class="contents-page">
+            <div class="page-meta"><span>FRIENDSLAND</span><span>СОДЕРЖАНИЕ</span></div>
+            <div class="contents-inner">
+              <p class="eyebrow">НАШ МИР · НАШИ ЗАПИСИ</p>
+              <h1>Полевой<br>дневник<span>.</span></h1>
+              <p class="contents-description">Небольшой Minecraft-проект, созданный игроками. Здесь собрана информация о мире, правилах и сборке.</p>
+              <div class="contents-list">
+                <button class="contents-link is-active" data-page="home"><span class="number">01</span><span>Главная</span><span class="arrow">↗</span></button>
+                <button class="contents-link" data-page="spawn"><span class="number">02</span><span>Спавн</span><span class="arrow">↗</span></button>
+                <button class="contents-link" data-page="rules"><span class="number">03</span><span>Правила</span><span class="arrow">↗</span></button>
+                <button class="contents-link" data-page="modpack"><span class="number">04</span><span>Сборка</span><span class="arrow">↗</span></button>
+                <button class="contents-link" data-page="news"><span class="number">05</span><span>Новости</span><span class="arrow">↗</span></button>
+              </div>
+              <div class="side-doodle" aria-hidden="true">
+                <svg viewBox="0 0 230 105"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 84c35-30 58-25 79-5 24-34 51-38 76-8 22-18 42-13 65 0M14 92c34-20 53-18 73-3 27-23 51-25 76-7 21-13 43-9 58 0M82 71l21-25 22 25v24H82zM76 72l27-33 28 33M94 95V79h17v16"/><circle cx="180" cy="24" r="13"/><path d="M180 5v-5m0 48v-5m-19-19h-5m48 0h-5"/></g></svg>
+                <span>набросок на полях</span>
+              </div>
             </div>
-            <div class="pencil-doodle" aria-hidden="true">
-              <svg viewBox="0 0 220 105">
-                <g fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M7 83c35-30 54-23 76-5 25-35 49-36 74-8 19-16 34-13 55 0"/>
-                  <path d="M15 90c32-18 50-16 72-2 23-22 49-23 72-5 21-12 37-8 52 0"/>
-                  <path d="M83 69l19-24 20 24v24H83zM78 70l24-30 25 30M94 93V78h10v15"/>
-                  <circle cx="174" cy="24" r="13"/><path d="M174 5v-5m0 48v-5m-19-19h-5m48 0h-5"/>
-                </g>
-              </svg>
-              <span>маленький набросок</span>
-            </div>
-          </div>
-          <div class="page-bottom"><span>01 / CONTENTS</span><span>✳</span></div>
-        </aside>
+            <div class="page-footer"><span>FIELD NOTES · 2026</span><span>✳</span></div>
+          </aside>
 
-        <section class="right-page" aria-live="polite">
-          <div class="page-grain"></div>
-          <div class="page-front" id="page-front">
-            <div class="page-topline"><span id="page-category">WELCOME NOTE</span><span id="page-number">01 / 05</span></div>
-            <div class="page-content" id="page-content">
-              <section class="content-panel cover-panel">
-                <div class="cover-kicker"><span class="asterisk">✳</span> MINECRAFT PROJECT · ПОЛЕВОЙ ДНЕВНИК</div>
-                <h1>Добро пожаловать<br><em>в Friendsland</em></h1>
-                <p class="cover-lead">Это не просто сервер. Это мир, который мы создаём вместе — блок за блоком, страницей за страницей.</p>
-                <div class="cover-illustration">
-                  <span class="tape"></span>
-                  <svg viewBox="0 0 520 260" role="img" aria-label="Набросок домика и холмов">
-                    <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-                      <circle cx="420" cy="55" r="27" stroke-width="2.5"/>
-                      <path d="M420 15v-8m0 96v-8m-39-40h-9m104 0h-9m-72-29-7-7m65 65-7-7m0-51 7-7m-65 65 7-7" stroke-width="2"/>
-                      <path d="M18 204c70-67 130-65 184-26 56-75 121-80 176-27 53-50 91-35 126 2" stroke-width="3.5"/>
-                      <path d="M16 222c74-48 137-35 186-10 53-48 122-55 178-20 51-33 94-23 128-4" stroke-width="2"/>
-                      <path d="M193 158l43-48 48 48v65h-91z M180 159l56-61 57 61 M222 223v-40h25v40 M204 170h17v18h-17 M257 170h17v18h-17" stroke-width="3"/>
-                      <path d="M237 96V78m-5 8 5-9 5 9" stroke-width="2"/>
-                      <path d="M24 243c88-10 176-7 262-1 75 5 137 2 207-9" stroke-width="2"/>
-                      <path d="M67 64c-9-17 14-25 23-10 8-14 28-5 23 10-4 14-25 24-25 24S72 77 67 64z" stroke-width="2"/>
-                    </g>
-                  </svg>
-                  <span class="illustration-caption">набросок места, которое ещё предстоит открыть</span>
-                </div>
-                <div class="cover-bottom">
-                  <span class="handwritten">«История только начинается»</span>
-                  <button class="turn-button" data-page="spawn">Перейти к спавну <b>↗</b></button>
-                </div>
-              </section>
+          <section class="active-page" id="active-page" aria-live="polite">
+            <div class="page-front" id="page-front">
+              <div class="page-meta"><span id="page-label">WELCOME NOTE</span><span id="page-index">01 / 05</span></div>
+              <div class="page-content" id="page-content">
+                <section class="home-page">
+                  <p class="eyebrow">✳ ДОБРО ПОЖАЛОВАТЬ</p>
+                  <h2>Friendsland —<br><em>мир, созданный игроками.</em></h2>
+                  <p>Небольшой Minecraft-проект, созданный игроками. Исследуй мир, знакомься с правилами и заглядывай в записи о сборке.</p>
+                  <div class="hero-image-frame"><img src="assets/friendsland-emblem.jpg" alt="Рукописная эмблема Friendsland"><span class="photo-caption">наш первый набросок эмблемы</span></div>
+                  <div class="home-details">
+                    <div><span class="mini-label">ВЕРСИЯ</span><strong id="minecraft-version">Minecraft 1.20.1</strong></div>
+                    <div><span class="mini-label">ЗАГРУЗЧИК</span><strong id="minecraft-loader">Forge 47.4.32</strong></div>
+                  </div>
+                  <div class="page-actions"><span class="handwritten-quote">«История только начинается»</span><button class="primary-button" data-page="spawn">Открыть спавн <span>↗</span></button></div>
+                </section>
+              </div>
+              <div class="page-footer"><span id="page-footer-label">FRIENDSLAND · START HERE</span><span id="page-footer-index">01</span></div>
             </div>
-            <div class="page-bottom"><span id="page-footer">FRIENDSLAND · START HERE</span><span id="page-foot-number">01</span></div>
-          </div>
-          <div class="turning-sheet" id="turning-sheet" aria-hidden="true">
-            <div class="sheet-face sheet-front" id="sheet-front"></div>
-            <div class="sheet-face sheet-back">
-              <span class="back-sketch">✳</span><span class="back-note">ещё одна страница<br>наших заметок</span>
+            <div class="turn-sheet" id="turn-sheet" aria-hidden="true">
+              <div class="turn-face turn-front" id="turn-front"></div>
+              <div class="turn-face turn-back"><span>✳</span><small>ещё одна страница<br>наших заметок</small></div>
             </div>
-          </div>
-          <div class="spine-shadow"></div>
-        </section>
-
-        <div class="binding" aria-hidden="true">
-          <span></span><span></span><span></span><span></span><span></span><span></span>
+          </section>
+          <div class="book-spine" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
       </div>
-
-      <div class="book-controls">
-        <button id="prev-page" class="arrow-control" aria-label="Предыдущая страница" disabled>←</button>
-        <span class="control-hint" id="control-hint">выбери раздел в содержании</span>
-        <button id="next-page" class="arrow-control" aria-label="Следующая страница">→</button>
+      <div class="page-controls">
+        <button class="page-arrow" id="previous-page" aria-label="Предыдущая страница" disabled>←</button>
+        <span id="page-status">СТРАНИЦА 01 ИЗ 05</span>
+        <button class="page-arrow" id="next-page" aria-label="Следующая страница">→</button>
       </div>
+      <p class="editing-hint">Тексты и данные сайта редактируются отдельно — в файле <code>content.js</code>.</p>
     </main>
 
-    <footer class="site-footer">
-      <span>Friendsland · Minecraft project</span>
-      <span>нарисовано на полях ✎</span>
-      <span>made with curiosity</span>
-    </footer>
+    <footer class="site-footer"><span>Friendsland · Minecraft project</span><span>сделано с карандашом и любовью к миру</span><a href="#home" data-page="home">на первую страницу ↑</a></footer>
   </div>
-
-  <template id="template-spawn">
-    <section class="content-panel">
-      <div class="section-kicker">02 / ПЕРВАЯ ОСТАНОВКА</div>
-      <div class="section-title-row"><h2>Спавн</h2><span class="hand-stamp">START<br>POINT</span></div>
-      <p class="page-lead">Место, с которого начинается путешествие по Friendsland.</p>
-      <div class="spawn-map">
-        <svg viewBox="0 0 580 245" role="img" aria-label="Черновой рисунок карты спавна">
-          <g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M30 170c52-78 102-88 151-47 41-74 98-78 145-24 61-61 132-27 221 28" stroke-width="3"/>
-            <path d="M26 187c71-42 121-38 160-9 57-43 105-45 153-15 75-39 130-13 205 20" stroke-width="2"/>
-            <path d="M255 108l26-29 31 29v40h-57zM248 109l33-37 34 37M270 148v-23h15v23" stroke-width="2.5"/>
-            <path d="M280 64v-22m-8 10 8-12 8 12" stroke-width="2"/>
-            <path d="M50 54l14-10 14 10-14 10zM460 70l14-10 14 10-14 10z" stroke-width="2"/>
-            <path d="M90 208l16-25 16 25m-24-9h16M405 207l16-25 16 25m-24-9h16" stroke-width="2"/>
-            <path d="M22 224c133-14 270-8 387-1 60 4 109 1 152-8" stroke-width="2"/>
-          </g>
-        </svg>
-        <span class="map-pin">✳ здесь будет карта</span>
-      </div>
-      <div class="note-grid">
-        <article class="note-card"><span class="mini-label">КООРДИНАТЫ</span><strong>Будут добавлены</strong><p>Укажем точку появления и важные ориентиры.</p></article>
-        <article class="note-card"><span class="mini-label">ВАЖНЫЕ МЕСТА</span><strong>Скоро на карте</strong><p>Порталы, общественные постройки и полезные точки.</p></article>
-      </div>
-      <p class="pencil-note">✎ Когда подготовим карту, здесь появятся координаты и правила безопасной зоны спавна.</p>
-    </section>
-  </template>
-
-  <template id="template-rules">
-    <section class="content-panel">
-      <div class="section-kicker">03 / ДОГОВОРЁННОСТИ</div>
-      <h2>Правила сервера</h2>
-      <p class="page-lead">Чтобы приключения оставались интересными для всех, договоримся об общих правилах.</p>
-      <div class="rule-list">
-        <article><span>01</span><div><h3>Уважай игроков</h3><p>Оскорбления, травля и намеренное провоцирование конфликтов не приветствуются.</p></div></article>
-        <article><span>02</span><div><h3>Не используй читы</h3><p>Запрещены читы, эксплойты и сторонние преимущества, нарушающие честную игру.</p></div></article>
-        <article><span>03</span><div><h3>Не мешай игре других</h3><p>Подробные правила PvP, рейдов, территорий и строительства будут опубликованы отдельно.</p></div></article>
-      </div>
-      <p class="pencil-note">Черновик: администрация ещё должна утвердить окончательную редакцию правил и систему наказаний.</p>
-    </section>
-  </template>
-
-  <template id="template-modpack">
-    <section class="content-panel">
-      <div class="section-kicker">04 / ЧТО ВНУТРИ РЮКЗАКА</div>
-      <div class="section-title-row"><h2>Сборка</h2><span class="hand-stamp">MOD<br>NOTES</span></div>
-      <p class="page-lead">Все детали, необходимые для входа на сервер, будут собраны на этой странице.</p>
-      <div class="spec-grid">
-        <article><span class="mini-label">MINECRAFT</span><strong>1.20.1</strong><p>Версия игры</p></article>
-        <article><span class="mini-label">LOADER</span><strong>Forge 47.4.32</strong><p>Загрузчик модификаций</p></article>
-      </div>
-      <h3 class="subheading">Что будет здесь</h3>
-      <ul class="check-list"><li>Ссылка на скачивание сборки</li><li>Полный список модов и их версий</li><li>Инструкция по установке</li><li>Рекомендации по выделению памяти</li></ul>
-      <p class="pencil-note">Ссылка на сборку появится после финальной проверки файлов.</p>
-    </section>
-  </template>
-
-  <template id="template-news">
-    <section class="content-panel">
-      <div class="section-kicker">05 / СВЕЖИЕ ЗАПИСИ</div>
-      <h2>Новости</h2>
-      <p class="page-lead">Небольшая летопись обновлений и событий Friendsland.</p>
-      <article class="news-entry"><span class="news-date">27 · 12 · 2026</span><div><h3>Сайт Friendsland открыт</h3><p>У проекта появился собственный сайт. Здесь будут публиковаться правила, информация о сборке и новости сервера.</p></div><b>✳</b></article>
-      <div class="empty-note">Следующая запись появится здесь.<br><span>✎ не забыть записать новое приключение</span></div>
-    </section>
-  </template>
-
-  <script src="script.js"></script>
+  <script src="content.js"></script>
+  <script src="app.js"></script>
 </body>
 </html>
