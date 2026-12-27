@@ -1,47 +1,42 @@
 <!doctype html>
 <html lang="ru">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#e9dfc9">
-  <title>Friendsland — скоро открытие</title>
-  <style>
-    @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;700;800&display=swap');
-    :root{--paper:#f3ecd9;--ink:#25251f;--muted:#777365;--line:#c8bea8}
-    *{box-sizing:border-box}
-    body{margin:0;color:var(--ink);background:#d8d0bf;font-family:Nunito,system-ui,sans-serif}
-    .page{max-width:980px;min-height:100vh;margin:24px auto;padding:clamp(22px,5vw,58px);background:var(--paper);position:relative;box-shadow:0 12px 40px #332b1c22;overflow:hidden}
-    .page:before{content:"";position:absolute;inset:12px;border:1px solid #c9bea8;pointer-events:none}
-    header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:2px dashed var(--line);padding-bottom:18px}
-    .logo{font:42px 'Patrick Hand',cursive;letter-spacing:1px}
-    .tag{font:18px 'Patrick Hand',cursive;color:var(--muted);transform:rotate(-3deg)}
-    main{max-width:720px;margin:clamp(65px,12vh,120px) auto 70px;text-align:center;position:relative}
-    .scribble{font:20px 'Patrick Hand',cursive;color:var(--muted);transform:rotate(-4deg);display:inline-block}
-    h1{font:clamp(54px,10vw,94px)/.95 'Patrick Hand',cursive;margin:18px 0 20px}
-    p{font-size:18px;line-height:1.7;color:#565347}
-    .note{display:inline-block;margin:26px auto 0;padding:14px 22px;border:2px solid var(--ink);border-radius:8px;transform:rotate(1.5deg);font:22px 'Patrick Hand',cursive;background:#f8f2e3}
-    .doodle{position:absolute;font:42px 'Patrick Hand',cursive;color:#5a594e;opacity:.7}
-    .d1{top:12%;left:5%;transform:rotate(-17deg)}.d2{right:7%;top:30%;transform:rotate(13deg)}.d3{bottom:12%;left:13%;transform:rotate(8deg)}
-    footer{border-top:2px dashed var(--line);padding-top:16px;text-align:center;color:var(--muted);font:18px 'Patrick Hand',cursive}
-    a{color:inherit}
-    @media(max-width:600px){.page{margin:0;min-height:100vh}.logo{font-size:34px}.tag{font-size:15px}.doodle{font-size:30px}}
-  </style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#eee5d1">
+<meta name="description" content="Friendsland — Minecraft-проект. Правила, сборка и новости сервера.">
+<title>Friendsland — наш игровой дневник</title><link rel="stylesheet" href="style.css">
 </head>
-<body>
-  <div class="page">
-    <header>
-      <div class="logo">✎ Friendsland</div>
-      <div class="tag">записная книжка нашего мира</div>
-    </header>
-    <main>
-      <span class="scribble">страница 01 · начало истории</span>
-      <div class="doodle d1">✳</div><div class="doodle d2">⌁</div><div class="doodle d3">✧</div>
-      <h1>Мы готовим<br>что-то интересное</h1>
-      <p>Friendsland — игровой мир, который сейчас собирается по кусочкам.<br>
-      Скоро здесь появятся правила, описание сборки, новости и всё самое важное о сервере.</p>
-      <div class="note">Сайт ещё в разработке — загляни чуть позже!</div>
-    </main>
-    <footer>Friendsland · сделано с карандашом и любовью к Minecraft</footer>
-  </div>
-</body>
-</html>
+<body><div class="paper">
+<header class="header">
+<a class="brand" href="#home"><span class="mark">F<span>✳</span></span><b>Friendsland</b></a>
+<button class="menu-toggle" aria-expanded="false" aria-controls="nav">☰</button>
+<nav id="nav"><a href="#about">О сервере</a><a href="#rules">Правила</a><a href="#modpack">Сборка</a><a href="#news">Новости</a></nav>
+<span class="header-note">полевой дневник проекта</span>
+</header>
+<main>
+<section class="hero" id="home">
+<div><p class="eyebrow">✳ Minecraft project · записка № 001</p><h1>Добро пожаловать<br><em>в Friendsland</em></h1>
+<p class="lead">Это наш небольшой уголок в Minecraft. Здесь будут собраны правила, информация о сборке и новости проекта.</p>
+<div class="actions"><a class="button dark" href="#about">Открыть дневник ↘</a><a class="link" href="#modpack">Посмотреть сборку →</a></div>
+<p class="hand-note">«История только начинается»</p></div>
+<div class="sketch"><span class="caption">набросок мира</span><span class="tape"></span>
+<svg viewBox="0 0 480 340" role="img" aria-label="Нарисованный холм и домик">
+<g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<circle cx="365" cy="72" r="37" stroke-width="3"/><path d="M365 18v-12 M365 126v-12 M311 72h-13 M432 72h-13 M327 34l-9-9 M412 119l-9-9 M403 34l9-9 M318 119l9-9" stroke-width="2.5"/>
+<path d="M24 264c53-55 88-56 134-28 37-54 93-64 143-24 47-42 97-30 155 17 M19 282c66-41 111-33 147-10 45-39 97-45 143-17 55-32 99-17 151 12" stroke-width="4"/>
+<path d="M178 219l42-46 43 46v64h-85z M167 222l53-58 55 58 M208 283v-38h26v38 M184 235h17v18h-17 M242 235h14v18h-14" stroke-width="3"/>
+<path d="M31 326c93-13 171-9 254-2 64 5 119 2 165-9" stroke-width="2"/>
+</g></svg><span class="sketch-note">рисунок<br>карандашом</span></div>
+</section>
+<section class="card" id="about"><p class="kicker">01 / заметки</p><h2>О сервере</h2>
+<p>Friendsland — Minecraft-проект. Здесь появится описание концепции, особенностей мира и того, что ждёт игроков.</p>
+<div class="facts"><article><small>A</small><h3>Версия игры</h3><p>Minecraft 1.20.1</p></article><article><small>B</small><h3>Загрузчик</h3><p>Forge 47.4.32</p></article><article><small>C</small><h3>Статус</h3><p>Информация готовится</p></article></div>
+<div class="server-ip"><div><small>адрес сервера</small><strong id="ip">IP будет добавлен позже</strong></div><button id="copy-ip" disabled>Скопировать IP</button></div>
+</section>
+<section class="split section" id="rules"><div><p class="kicker">02 / договорённости</p><h2>Правила</h2></div><div><p>Здесь будет опубликован полный список правил Friendsland: поведение игроков, PvP, территории, рейды и наказания.</p><div class="note">✎ Пока это место для финальной редакции правил.</div></div></section>
+<section class="section" id="modpack"><p class="kicker">03 / содержимое рюкзака</p><h2>Сборка</h2><div class="modpack"><div class="crate" aria-hidden="true">▧<small>ящик с деталями</small></div><div><p>В этом разделе будут инструкции по установке, список модов, версии файлов и рекомендации перед входом на сервер.</p>
+<ul><li>✓ Версия Minecraft: 1.20.1</li><li>✓ Forge: 47.4.32</li><li>… Полный список модов — готовится</li></ul><p class="muted">Ссылку на скачивание добавим, когда сборка будет окончательно подготовлена.</p></div></div></section>
+<section class="section" id="news"><p class="kicker">04 / свежие записи</p><h2>Новости</h2><article class="news"><small>27 · 12 · 2026</small><div><h3>Сайт Friendsland открыт</h3><p>Это первая запись в дневнике проекта. Здесь будут появляться новости о сервере, обновлениях сборки и важных изменениях.</p></div><b>✳</b></article></section>
+<section class="contact"><div><p class="kicker">05 / на полях</p><h2>Есть что добавить?</h2><p>Контакты администрации и ссылки на сообщество появятся здесь.</p></div><span>↗</span></section>
+</main><footer><span>Friendsland · Minecraft project</span><span>страница из нашего скетчбука</span><a href="#home">Наверх ↑</a></footer>
+</div><div class="toast" id="toast" role="status"></div><script src="script.js"></script></body></html>
