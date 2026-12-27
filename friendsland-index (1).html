@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#e9dfc9">
+  <title>Friendsland — скоро открытие</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;600;700;800&display=swap');
+    :root{--paper:#f3ecd9;--ink:#25251f;--muted:#777365;--line:#c8bea8}
+    *{box-sizing:border-box}
+    body{margin:0;color:var(--ink);background:#d8d0bf;font-family:Nunito,system-ui,sans-serif}
+    .page{max-width:980px;min-height:100vh;margin:24px auto;padding:clamp(22px,5vw,58px);background:var(--paper);position:relative;box-shadow:0 12px 40px #332b1c22;overflow:hidden}
+    .page:before{content:"";position:absolute;inset:12px;border:1px solid #c9bea8;pointer-events:none}
+    header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:2px dashed var(--line);padding-bottom:18px}
+    .logo{font:42px 'Patrick Hand',cursive;letter-spacing:1px}
+    .tag{font:18px 'Patrick Hand',cursive;color:var(--muted);transform:rotate(-3deg)}
+    main{max-width:720px;margin:clamp(65px,12vh,120px) auto 70px;text-align:center;position:relative}
+    .scribble{font:20px 'Patrick Hand',cursive;color:var(--muted);transform:rotate(-4deg);display:inline-block}
+    h1{font:clamp(54px,10vw,94px)/.95 'Patrick Hand',cursive;margin:18px 0 20px}
+    p{font-size:18px;line-height:1.7;color:#565347}
+    .note{display:inline-block;margin:26px auto 0;padding:14px 22px;border:2px solid var(--ink);border-radius:8px;transform:rotate(1.5deg);font:22px 'Patrick Hand',cursive;background:#f8f2e3}
+    .doodle{position:absolute;font:42px 'Patrick Hand',cursive;color:#5a594e;opacity:.7}
+    .d1{top:12%;left:5%;transform:rotate(-17deg)}.d2{right:7%;top:30%;transform:rotate(13deg)}.d3{bottom:12%;left:13%;transform:rotate(8deg)}
+    footer{border-top:2px dashed var(--line);padding-top:16px;text-align:center;color:var(--muted);font:18px 'Patrick Hand',cursive}
+    a{color:inherit}
+    @media(max-width:600px){.page{margin:0;min-height:100vh}.logo{font-size:34px}.tag{font-size:15px}.doodle{font-size:30px}}
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div class="logo">✎ Friendsland</div>
+      <div class="tag">записная книжка нашего мира</div>
+    </header>
+    <main>
+      <span class="scribble">страница 01 · начало истории</span>
+      <div class="doodle d1">✳</div><div class="doodle d2">⌁</div><div class="doodle d3">✧</div>
+      <h1>Мы готовим<br>что-то интересное</h1>
+      <p>Friendsland — игровой мир, который сейчас собирается по кусочкам.<br>
+      Скоро здесь появятся правила, описание сборки, новости и всё самое важное о сервере.</p>
+      <div class="note">Сайт ещё в разработке — загляни чуть позже!</div>
+    </main>
+    <footer>Friendsland · сделано с карандашом и любовью к Minecraft</footer>
+  </div>
+</body>
+</html>
