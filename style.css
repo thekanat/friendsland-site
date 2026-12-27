@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Nunito:wght@400;500;600;700;800;900&display=swap');
+:root{--ink:#28271f;--soft:#565246;--muted:#827967;--paper:#f0e7d4;--paper2:#f8f1e2;--line:#cbbfa7;--red:#985542}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#bfb5a2;color:var(--ink);font-family:'Nunito',system-ui,sans-serif}
+.desk{min-height:100vh;padding:24px clamp(14px,4vw,60px) 25px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 50% 40%,#e0d7c6 0,#c9bfad 66%,#b5aa98 100%)}
+.topbar,.site-footer{max-width:1180px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:15px;position:relative;z-index:2}
+.topbar{padding:0 6px 24px;border-bottom:1px solid #6f665533}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:28px 'Patrick Hand',cursive}
+.brand-icon{width:37px;height:37px;border:2px solid var(--ink);border-radius:50%;display:grid;place-items:center;position:relative;transform:rotate(-8deg);font-size:25px}
+.brand-icon span{position:absolute;right:-8px;top:-8px;font-size:15px;color:var(--red)}
+.topbar-caption,.topbar-edition{font:15px 'Patrick Hand',cursive;color:#655f52}
+.desk-note{position:absolute;font:17px 'Patrick Hand',cursive;color:#665d4d;opacity:.65;pointer-events:none}
+.note-left{left:15px;top:44%;transform:rotate(-9deg);writing-mode:vertical-rl}
+.note-right{right:18px;top:34%;transform:rotate(7deg);text-align:center}
+.book-shell{width:min(1120px,100%);margin:38px auto 16px;perspective:2200px;position:relative;z-index:1}
+.book{display:grid;grid-template-columns:1fr 1fr;position:relative;filter:drop-shadow(0 20px 19px #3a302322);isolation:isolate}
+.book:before{content:"";position:absolute;inset:0;background:#d3c5a9;border-radius:4px 8px 8px 4px;box-shadow:inset 0 0 0 1px #8e8063;z-index:-2}
+.book-shadow{position:absolute;inset:8px 0 7px;background:#77684e;filter:blur(16px);opacity:.2;z-index:-3}
+.left-page,.right-page{min-height:690px;position:relative;background:var(--paper);overflow:hidden}
+.left-page{padding:24px 34px 22px 40px;border-radius:5px 0 0 5px;background:linear-gradient(90deg,#e1d6c1 0,#f1e8d7 5%,var(--paper) 100%);box-shadow:inset -13px 0 17px -17px #594d3b}
+.right-page{padding:24px 38px 22px 40px;border-radius:0 5px 5px 0;background:linear-gradient(90deg,#e1d6c1 0,#f6efdf 5%,var(--paper2) 100%);box-shadow:inset 13px 0 18px -18px #443927;transform-style:preserve-3d}
+.left-page:before,.right-page:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0,transparent 30px,#a89b7b17 31px);pointer-events:none}
+.left-page:after,.right-page:after{content:"";position:absolute;top:0;bottom:0;left:25px;width:1px;background:#b873623c;pointer-events:none}
+.page-topline,.page-bottom{position:relative;z-index:2;display:flex;align-items:center;justify-content:space-between;color:#8a806c;font:13px 'Patrick Hand',cursive;letter-spacing:1px;border-bottom:1px solid #b9ad963c;padding-bottom:12px}
+.page-bottom{position:absolute;left:40px;right:38px;bottom:20px;border:0;border-top:1px solid #b9ad9645;padding:11px 0 0}
+.left-content{position:relative;z-index:1;padding:46px 8px 90px}
+.hand-label,.section-kicker{font:15px 'Patrick Hand',cursive;letter-spacing:1px;color:var(--muted)}
+.left-content h2{font:clamp(54px,6vw,76px)/.87 'Patrick Hand',cursive;margin:14px 0 18px}
+.red-dot{color:var(--red)}
+.left-intro{font-size:14px;line-height:1.75;color:var(--soft);max-width:310px}
+.index-list{display:grid;gap:4px;margin-top:30px}
+.index-link{display:grid;grid-template-columns:30px 1fr 20px;align-items:center;gap:7px;text-align:left;border:0;border-bottom:1px dashed #b9ad9677;border-radius:0;background:transparent;box-shadow:none;padding:10px 6px;font:20px 'Patrick Hand',cursive;color:#4f4a3e;cursor:pointer;transform:none}
+.index-link span{font:13px 'Nunito',sans-serif;color:#9a8d75}
+.index-link i{font-style:normal;color:var(--red);opacity:0;transition:.2s}
+.index-link:hover i,.index-link.active i{opacity:1}
+.index-link.active{background:#e2d6c251;color:#7a4233}
+.pencil-doodle{position:absolute;bottom:2px;left:15px;right:5px;color:#4c4a3e;opacity:.78}
+.pencil-doodle svg{width:70%;height:90px;display:block;margin-left:auto}
+.pencil-doodle span{font:13px 'Patrick Hand',cursive;color:var(--muted);display:block;text-align:right}
+.binding{position:absolute;left:50%;top:0;bottom:0;width:20px;transform:translateX(-50%);z-index:5;display:flex;flex-direction:column;justify-content:space-around;align-items:center;background:linear-gradient(90deg,#8c7b5d33,#f9f0df 45%,#85755655);box-shadow:0 0 12px #50432c35}
+.binding span{width:9px;height:9px;border-radius:50%;background:#a99a7c;box-shadow:inset 1px 1px 2px #51442f,0 1px 1px #fff8}
+.right-page .page-front{position:relative;z-index:1;min-height:640px;display:flex;flex-direction:column;transform-style:preserve-3d}
+.page-content{position:relative;z-index:1;flex:1;padding:45px 7px 65px}
+.content-panel{max-width:590px;margin:0 auto;animation:inkIn .32s ease both}
+@keyframes inkIn{from{opacity:.55;transform:translateY(5px)}to{opacity:1;transform:translateY(0)}}
+.cover-kicker{font:14px 'Patrick Hand',cursive;letter-spacing:1px;color:var(--muted)}
+.asterisk{color:var(--red);font-size:20px;margin-right:5px}
+.cover-panel h1{font:clamp(45px,5.1vw,68px)/.94 'Patrick Hand',cursive;letter-spacing:-.7px;margin:18px 0;color:var(--ink)}
+.cover-panel h1 em{font-style:normal;color:var(--red)}
+.cover-lead,.page-lead{font-size:15px;line-height:1.8;color:var(--soft);max-width:500px}
+.cover-illustration{margin:23px 4px 15px;position:relative;border:1px solid #85775d80;background:#eee4d0;padding:17px 12px 26px;transform:rotate(-.8deg);box-shadow:3px 4px 0 #493e2b12}
+.cover-illustration:after{content:"";position:absolute;inset:6px;border:1px solid #8a7a5a55;pointer-events:none}
+.cover-illustration svg{width:100%;height:205px;color:#36352d;position:relative;z-index:1}
+.tape{position:absolute;width:74px;height:21px;top:-11px;left:43%;background:#bdad7b8a;transform:rotate(4deg);z-index:2}
+.illustration-caption{font:13px 'Patrick Hand',cursive;color:var(--muted);position:absolute;right:15px;bottom:7px;z-index:2}
+.cover-bottom{display:flex;align-items:center;justify-content:space-between;gap:13px;margin-top:20px}
+.handwritten{font:18px 'Patrick Hand',cursive;color:#7b725f;transform:rotate(-3deg)}
+.turn-button{border:2px solid #38372e;background:#38372e;color:#f8f1e2;padding:10px 14px;font:17px 'Patrick Hand',cursive;cursor:pointer;box-shadow:2px 3px 0 #3b342520;transform:rotate(.7deg);white-space:nowrap}
+.turn-button:hover{transform:rotate(0) translateY(-2px)}
+.section-title-row{display:flex;align-items:flex-start;justify-content:space-between}
+.content-panel h2{font:clamp(48px,5vw,66px)/.95 'Patrick Hand',cursive;margin:11px 0 17px}
+.hand-stamp{border:2px solid var(--red);color:var(--red);padding:7px 10px;font:14px/1 'Patrick Hand',cursive;text-align:center;transform:rotate(8deg);margin:3px 10px 0 0}
+.spawn-map{position:relative;margin:20px 2px 20px;border:1px dashed #a99a7d;background:#eee5d3;padding:10px 12px 21px;transform:rotate(.6deg)}
+.spawn-map svg{width:100%;height:190px;color:#37362f}
+.map-pin{position:absolute;right:12px;bottom:5px;color:var(--red);font:14px 'Patrick Hand',cursive;transform:rotate(-5deg)}
+.note-grid,.spec-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:18px 0}
+.note-card,.spec-grid article{border:1px solid #bcae93;padding:12px;background:#f7efdf88;transform:rotate(-.5deg)}
+.note-card:nth-child(2){transform:rotate(.7deg)}
+.mini-label{font:12px 'Patrick Hand',cursive;color:var(--red);letter-spacing:.7px;display:block;margin-bottom:6px}
+.note-card strong,.spec-grid strong{font:18px 'Patrick Hand',cursive;display:block}
+.note-card p,.spec-grid p{font-size:12px;line-height:1.55;margin:5px 0 0;color:var(--muted)}
+.pencil-note{border-left:2px solid var(--red);padding:9px 13px;margin:17px 0;background:#e6dac45a;color:#786d58;font:16px 'Patrick Hand',cursive;line-height:1.5}
+.rule-list{display:grid;gap:6px;margin:25px 0}
+.rule-list article{display:grid;grid-template-columns:38px 1fr;gap:10px;padding:12px 4px;border-bottom:1px dashed #b9ad9677}
+.rule-list article>span{font:18px 'Patrick Hand',cursive;color:var(--red)}
+.rule-list h3,.news-entry h3{font:21px 'Patrick Hand',cursive;margin:0 0 4px}
+.rule-list p,.news-entry p{font-size:13px;line-height:1.65;margin:0;color:var(--soft)}
+.subheading{font:21px 'Patrick Hand',cursive;margin:23px 0 9px}
+.check-list{margin:10px 0;padding-left:22px;color:var(--soft);font-size:14px;line-height:2}
+.news-entry{display:grid;grid-template-columns:95px 1fr 20px;gap:12px;padding:17px 14px;border:1px solid #bcae93;background:#f7efdf88;transform:rotate(-.4deg);margin-top:22px}
+.news-date{font:14px 'Patrick Hand',cursive;color:var(--red)}
+.news-entry>b{color:var(--red)}
+.empty-note{text-align:center;border:1px dashed #bcae93;padding:22px 10px;margin-top:27px;font:17px 'Patrick Hand',cursive;color:var(--muted);transform:rotate(.5deg)}
+.empty-note span{font-size:14px}
+.turning-sheet{position:absolute;z-index:6;left:0;right:0;top:0;bottom:0;perspective:2200px;pointer-events:none;transform-style:preserve-3d;display:none}
+.turning-sheet.active{display:block}
+.sheet-face{position:absolute;inset:0;backface-visibility:hidden;border-radius:0 5px 5px 0;overflow:hidden;background:linear-gradient(90deg,#e1d6c1 0,#f6efdf 5%,var(--paper2) 100%);box-shadow:inset 13px 0 18px -18px #443927}
+.sheet-face:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(0deg,transparent 0,transparent 30px,#a89b7b17 31px);pointer-events:none}
+.sheet-front{transform:rotateY(0deg);transform-origin:left center}
+.sheet-back{transform:rotateY(180deg);background:linear-gradient(270deg,#e1d6c1 0,#f1e8d7 7%,#f7efdf 100%);display:flex;align-items:center;justify-content:center;transform-origin:left center}
+.back-sketch{font:80px 'Patrick Hand',cursive;color:#a38b67;opacity:.6;transform:rotate(-12deg)}
+.back-note{position:absolute;right:40px;bottom:50px;color:#97896e;font:16px 'Patrick Hand',cursive;text-align:right}
+.turning-sheet.flip{animation:pageTurn .95s cubic-bezier(.68,.02,.25,1) forwards;transform-origin:left center}
+@keyframes pageTurn{0%{transform:rotateY(0deg);filter:drop-shadow(0 0 0 #31281900)}38%{filter:drop-shadow(12px 5px 8px #31281925)}100%{transform:rotateY(-180deg);filter:drop-shadow(0 0 0 #31281900)}}
+.right-page.turning .page-front{opacity:.12;transition:opacity .25s ease}
+.book.turning{pointer-events:none}
+.spine-shadow{position:absolute;z-index:4;left:50%;top:0;bottom:0;width:22px;transform:translateX(-50%);background:linear-gradient(90deg,#4c402a16,#fff4df45 45%,#51452e20);pointer-events:none}
+.book-controls{display:flex;align-items:center;justify-content:center;gap:25px;margin:18px 0 0}
+.arrow-control{width:40px;height:36px;border:1.5px solid #675e4d;background:#eee5d4;color:#37352e;font:22px 'Patrick Hand',cursive;cursor:pointer;box-shadow:2px 2px 0 #40372522;transform:rotate(-2deg)}
+.arrow-control:disabled{opacity:.28;cursor:default}
+.control-hint{min-width:190px;text-align:center;color:#69604f;font:15px 'Patrick Hand',cursive}
+.site-footer{max-width:1120px;margin:26px auto 0;padding:14px 5px;border-top:1px solid #6f665533;color:#6b6253;font:14px 'Patrick Hand',cursive}
+@media(max-width:850px){.desk-note{display:none}.left-page{padding-left:28px;padding-right:24px}.right-page{padding-left:29px;padding-right:27px}.cover-panel h1{font-size:53px}.cover-illustration svg{height:170px}.left-content h2{font-size:62px}}
+@media(max-width:620px){
+ .desk{padding:14px 9px 20px}.topbar{padding:0 6px 14px}.topbar-caption{display:none}.topbar-edition{font-size:12px}
+ .book-shell{margin:25px auto 10px;perspective:1600px}.book{grid-template-columns:34% 66%}
+ .left-page,.right-page{min-height:700px}.left-page{padding:17px 9px 16px 16px}.right-page{padding:17px 15px 16px 21px}
+ .left-page:after,.right-page:after{left:9px}.page-topline{font-size:10px;letter-spacing:.3px;padding-bottom:9px}.page-bottom{left:16px;right:15px;font-size:10px}
+ .left-content{padding:38px 2px 80px}.left-content h2{font-size:43px}.left-intro{font-size:11px;line-height:1.55}.hand-label{font-size:12px}
+ .index-link{grid-template-columns:20px 1fr;gap:3px;font-size:14px;padding:9px 1px}.index-link span{font-size:9px}.index-link i{display:none}
+ .pencil-doodle svg{height:58px;width:100%}.pencil-doodle span{font-size:10px}
+ .binding{width:12px}.binding span{width:7px;height:7px}
+ .page-content{padding:30px 0 55px}.cover-panel h1{font-size:clamp(33px,7vw,46px);line-height:.98}.cover-kicker{font-size:10px;letter-spacing:.3px}.cover-lead,.page-lead{font-size:12px;line-height:1.6}
+ .cover-illustration{margin:16px 0 12px;padding:9px 5px 20px}.cover-illustration svg{height:130px}.illustration-caption{font-size:10px}.cover-bottom{display:block}.handwritten{display:block;font-size:14px;margin-bottom:14px}.turn-button{font-size:14px;padding:8px 9px}
+ .content-panel h2{font-size:39px}.section-kicker{font-size:11px}.hand-stamp{font-size:10px;padding:5px;margin-right:2px}
+ .spawn-map{margin:14px 0;padding:7px}.spawn-map svg{height:120px}.map-pin{font-size:10px}
+ .note-grid,.spec-grid{grid-template-columns:1fr;gap:7px}.note-card,.spec-grid article{padding:8px}.note-card strong,.spec-grid strong{font-size:14px}.note-card p,.spec-grid p{font-size:10px}
+ .pencil-note{font-size:12px;padding:7px 8px}.rule-list{margin:15px 0}.rule-list article{grid-template-columns:23px 1fr;gap:6px;padding:8px 0}.rule-list article>span{font-size:13px}.rule-list h3,.news-entry h3{font-size:16px}.rule-list p,.news-entry p{font-size:10px;line-height:1.5}
+ .subheading{font-size:16px;margin:15px 0 5px}.check-list{font-size:11px;line-height:1.7;padding-left:15px}
+ .news-entry{grid-template-columns:1fr 14px;gap:5px;padding:10px 8px}.news-date{grid-column:1/-1;font-size:11px}.news-entry>div{grid-column:1}.news-entry>b{grid-column:2;grid-row:2}.empty-note{font-size:12px;padding:14px 5px}.empty-note span{font-size:10px}
+ .book-controls{gap:15px}.control-hint{min-width:150px;font-size:12px}.arrow-control{width:34px;height:32px}.site-footer{font-size:12px;gap:7px}
+}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
